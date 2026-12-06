@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b13">
+  <title>Special Message</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh; display: flex; justify-content: center; align-items: center;
+      padding: 20px; background: radial-gradient(circle at top, #263047, #080b13 70%);
+      font-family: Arial, sans-serif; color: white; text-align: center;
+    }
+    .card {
+      width: 100%; max-width: 390px; padding: 40px 25px;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.15);
+      border-radius: 25px; box-shadow: 0 15px 50px #0008;
+      animation: appear 1.2s ease;
+    }
+    .icon { font-size: 55px; margin-bottom: 25px; }
+    h1 { font-size: 27px; line-height: 1.5; margin-bottom: 25px; }
+    p { color: #b8c1d4; margin-bottom: 30px; }
+    button {
+      background: linear-gradient(135deg, #d6b36a, #f3d99c); color: #171717;
+      border: 0; padding: 15px 35px; border-radius: 30px;
+      font-size: 16px; font-weight: bold; cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    #result { display: none; margin-top: 25px; font-size: 22px; line-height: 1.5; }
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon" aria-hidden="true">✉️</div>
+    <h1>Assalomu alaykum bratim qandaysiz</h1>
+    <p>Siz uchun kichik bir syurpriz bor</p>
+    <button type="button" onclick="showPrank()">Ochish</button>
+    <div id="result" aria-live="polite">
+      😂😂😂<br><br>
+      PRANK BRATIM<br><br>
+      Siz shunchaki hazil qurboni bo‘ldingiz
+    </div>
+  </main>
+  <script>
+    function showPrank() {
+      document.getElementById("result").style.display = "block";
+    }
+  </script>
+</body>
+</html>
